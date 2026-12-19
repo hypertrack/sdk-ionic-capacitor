@@ -5,6 +5,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [4.4.0] - 2026-12-18
+
+### Added
+
+- You can now make a one-time remote request for a worker’s location without starting continuous tracking.
+
+### Changed
+
+- Updated the native SDKs to [Android 7.16.0](https://github.com/hypertrack/sdk-android/releases/tag/7.16.0) and [iOS 5.16.0](https://github.com/hypertrack/sdk-ios/releases/tag/5.16.0).
+- The plugin now bundles the HyperTrack iOS framework and its device dSYM for crash symbolication. You can keep using CocoaPods. If you added the native HyperTrack SDK separately, remove that dependency to avoid linking it twice.
+- Use CocoaPods 1.10 or later. After updating `hypertrack-sdk-ionic-capacitor`, run `npx cap sync ios`.
+
+### Fixed
+
+- If your app also starts order tracking through the native SDK, switching workers while the request is pending no longer assigns the order to the new worker.
+
 ## [4.3.0] - 2026-11-21
 
 ### Added
@@ -440,3 +456,4 @@ We are excited to announce the release of HyperTrack Ionic Capacitor SDK 2.0.0, 
 [4.1.0]: https://github.com/hypertrack/sdk-ionic-capacitor/releases/tag/4.1.0
 [4.2.0]: https://github.com/hypertrack/sdk-ionic-capacitor/releases/tag/4.2.0
 [4.3.0]: https://github.com/hypertrack/sdk-ionic-capacitor/releases/tag/4.3.0
+[4.4.0]: https://github.com/hypertrack/sdk-ionic-capacitor/releases/tag/4.4.0
